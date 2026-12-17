@@ -5,7 +5,7 @@
 %global debug_package %{nil}
 
 Name:           grype
-Version:        0.122.1
+Version:        0.124.0
 Release:        1%{?dist}
 Summary:        Vulnerability scanner for container images, filesystems and SBOMs
 
@@ -101,6 +101,9 @@ done
 %{_datadir}/fish/vendor_completions.d/%{name}.fish
 
 %changelog
+* Thu Dec 17 2026 gmipf <gmipf64@gmail.com> - 0.124.0-1
+- Automated sync to upstream grype release v0.124.0; re-vendored linux_amd64 tarball (checked against the signed checksums), Release reset to 1.
+
 * Wed Nov 18 2026 gmipf <gmipf64@gmail.com> - 0.122.1-1
 - Automated sync to upstream grype release v0.122.1; re-vendored linux_amd64 tarball (SHA256-verified), Release reset to 1.
 
