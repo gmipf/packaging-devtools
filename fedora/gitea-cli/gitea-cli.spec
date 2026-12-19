@@ -9,7 +9,7 @@
 %global cmd gt
 
 Name:           gitea-cli
-Version:        2.2.0
+Version:        2.3.0
 Release:        1%{?dist}
 Summary:        Official command-line client for Gitea (gt), the successor of tea
 
@@ -100,6 +100,9 @@ grep -q '^complete -c %{cmd} ' %{buildroot}%{_datadir}/fish/vendor_completions.d
 %{_datadir}/fish/vendor_completions.d/%{cmd}.fish
 
 %changelog
+* Sat Dec 19 2026 gmipf <gmipf64@gmail.com> - 2.3.0-1
+- Automated sync to upstream gitea-cli release v2.3.0; re-vendored linux-amd64 binary, Release reset to 1.
+
 * Wed Dec 16 2026 gmipf <gmipf64@gmail.com> - 2.2.0-1
 - Automated sync to upstream gitea-cli release v2.2.0; re-vendored linux-amd64 binary, Release reset to 1.
 
